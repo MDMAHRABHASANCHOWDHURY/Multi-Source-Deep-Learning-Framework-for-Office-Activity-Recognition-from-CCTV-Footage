@@ -12,9 +12,7 @@
 
 This research presents a multi-source deep learning framework for single-label image classification across nine office activity categories. A YOLO-format detection dataset and a folder-structured Human Action Recognition (HAR) dataset are integrated into a common taxonomy. ImageNet-pretrained ResNet-18 and MobileNetV3-Large backbones are evaluated under three transfer-learning strategies.
 
-> **Note:** This repository provides a public overview and experimental summary. Raw datasets, source code, model checkpoints and sample images are not included.
 
----
 
 ## Novelty & Contributions
 
