@@ -1,0 +1,69 @@
+{
+    "best_model": {
+        "run_id": "resnet18__full_finetune",
+        "backbone": "resnet18",
+        "strategy": "full_finetune",
+        "test_accuracy": 0.9464613970588235,
+        "test_macro_f1": 0.8788506801584179,
+        "test_weighted_f1": 0.9466888497573952,
+        "bootstrap_95_ci_macro_f1": [
+            0.8616077160326954,
+            0.8950950923727046
+        ]
+    },
+    "grid": {
+        "backbones": [
+            "mobilenet_v3_large",
+            "resnet18"
+        ],
+        "strategies": [
+            "linear_probe",
+            "partial_finetune",
+            "full_finetune"
+        ],
+        "n_runs": 6
+    },
+    "ablation": {
+        "backbone_used": "resnet18",
+        "frozen_fractions_tested": [
+            0.0,
+            0.3,
+            0.5,
+            0.7,
+            0.9,
+            1.0
+        ]
+    },
+    "dataset": {
+        "n_classes": 9,
+        "classes": [
+            "Drinking",
+            "Eating",
+            "Fighting",
+            "Phubbing",
+            "Resting",
+            "Sleeping",
+            "Smoking",
+            "Working",
+            "Phone"
+        ],
+        "n_train": 22658,
+        "n_val": 4351,
+        "n_test": 4352,
+        "oversample_factor": 2,
+        "weak_classes": [
+            "Drinking",
+            "Phubbing",
+            "Resting",
+            "Working"
+        ]
+    },
+    "training_config": {
+        "image_size": 224,
+        "batch_size": 32,
+        "epochs_cap": 15,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0003,
+        "seed": 42
+    }
+}

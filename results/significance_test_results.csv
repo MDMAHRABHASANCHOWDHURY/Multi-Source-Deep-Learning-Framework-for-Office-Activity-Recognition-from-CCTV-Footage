@@ -1,0 +1,6 @@
+comparison,n_best_right_other_wrong,n_best_wrong_other_right,mcnemar_statistic,p_value,significant_at_0.05
+resnet18__full_finetune  vs  mobilenet_v3_large__linear_probe,600,79,398.2327,0.0,True
+resnet18__full_finetune  vs  resnet18__linear_probe,687,82,474.4031,0.0,True
+resnet18__full_finetune  vs  mobilenet_v3_large__full_finetune,113,101,0.5654,0.452084,False
+resnet18__full_finetune  vs  resnet18__partial_finetune,101,93,0.2526,0.615266,False
+resnet18__full_finetune  vs  mobilenet_v3_large__partial_finetune,104,109,0.0751,0.784027,False

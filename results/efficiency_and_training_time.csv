@@ -1,0 +1,7 @@
+run_id,backbone,strategy,total_params_M,trainable_params_M,flops_G,training_time_min,inference_latency_ms_per_image,test_macro_f1
+resnet18__full_finetune,resnet18,full_finetune,11.18,11.18,3.647,72.02,1.303,0.8789
+mobilenet_v3_large__linear_probe,mobilenet_v3_large,linear_probe,2.98,0.01,0.465,71.33,1.532,0.7186
+resnet18__linear_probe,resnet18,linear_probe,11.18,0.0,3.647,89.56,1.991,0.719
+resnet18__partial_finetune,resnet18,partial_finetune,11.18,8.99,3.647,71.71,2.22,0.8667
+mobilenet_v3_large__partial_finetune,mobilenet_v3_large,partial_finetune,2.98,2.5,0.465,74.31,2.262,0.8714
+mobilenet_v3_large__full_finetune,mobilenet_v3_large,full_finetune,2.98,2.98,0.465,78.02,2.307,0.869
